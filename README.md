@@ -219,35 +219,24 @@ Think of NLP as a language expert and ML/DL as the brains that need structured d
 🔹 What is NLP (Natural Language Processing)?
 
 NLP is the branch of AI that deals with human language (text or speech).
-
 Example: Google Translate, ChatGPT, Alexa.
-
 It helps computers read, understand, and generate language like humans.
-
 👉 In simple words: NLP is how computers "learn our language" (words, sentences, grammar, meaning).
 
 🔹 What is Computer Vision (CV)?
 
 CV is the branch of AI that deals with images and videos.
-
 Example: Face recognition, self-driving car cameras, medical image analysis.
-
 It helps computers see, recognize, and interpret visual information like humans do with eyes.
-
 👉 In simple words: CV is how computers "learn to see" (shapes, objects, movements).
 
 🔹 How NLP Transforms Input into Model-Understandable Language
 
 Raw Input: Human text (e.g., "The cat is sleeping").
-
 Preprocessing: Break text into tokens (words/subwords).
-
 "The", "cat", "is", "sleeping" → [tokens]
-
 Vectorization (Embedding): Convert tokens into numbers (vectors).
-
 Example: "cat" → [0.45, -0.12, 0.88, ...] (a numerical list)
-
 Model Input: The model understands only numbers, so it processes these vectors to find meaning.
 
 👉 Words become mathematical vectors that carry meaning.
@@ -255,15 +244,10 @@ Model Input: The model understands only numbers, so it processes these vectors t
 🔹 How CV Transforms Input into Model-Understandable Language
 
 Raw Input: An image (e.g., a cat photo).
-
 Pixel Conversion: Each image is made of pixels (numbers for color & brightness).
-
 Example: 256×256 image → a table of numbers.
-
 Feature Extraction: The model detects patterns (edges, shapes, colors).
-
 e.g., round shape → "eye", triangle → "ear".
-
 Model Input: These features are represented as vectors (numbers).
 
 👉 Images become mathematical tensors that represent objects and patterns.
@@ -271,15 +255,43 @@ Model Input: These features are represented as vectors (numbers).
 🔹 Common Bridge
 
 Both NLP and CV convert raw human input (words or images) into numbers (vectors/matrices/tensors).
-
 AI models only understand numbers and patterns, not words or pictures directly.
 
 ✨ In one line:
-
 NLP = teaching computers human language by turning words into numbers.
-
 CV = teaching computers vision by turning images into numbers.
 
 <img width="1536" height="1024" alt="image" src="https://github.com/user-attachments/assets/2488e00a-719c-4eaf-93f7-7f248d87d6ef" />
 
 
+What is Artificial Intelligence?
+
+Artificial intelligence (AI) refers to the field of computer science focused on developing intelligent machines that can perform complex tasks, such as analyzing, reasoning, and learning that would typically require human intelligence. AI systems are designed to perceive their environment, reason and learn from data, and make decisions or take actions to achieve specific goals.
+
+Explainable AI (XAI) refers to a set of techniques and processes that help you understand the rationale behind the output of a machine learning algorithm. With XAI, you can meet regulatory requirements, improve and debug your models, and have more trust in your AI models’ decisions and predictions.
+
+As stated above, AI includes machine learning. It also encompasses other AI and data science techniques such as deep learning, natural language processing, computer vision, and robotics as described below.
+
+Key AI techniques:
+
+    Machine Learning: Using algorithms to enable computers to learn from and make predictions or decisions based on data. As machine learning algorithms are exposed to more data through training, their performance enhances over time. The learning acquired from applying these algorithms on the training data culminates in the formation of machine learning models.
+
+    Generative AI: A branch of artificial intelligence that focuses on creating new content, such as images, music, or text, that resembles the style and substance of its training data, but is entirely unique.
+
+    Natural Language Processing: Enabling computers to understand, interpret, and generate human language.
+
+    Computer Vision: Teaching computers to understand and analyze visual data, such as images or videos.
+
+    Deep Learning: Employing neural networks that function with multiple layers like a human brain to learn complex patterns and representations from data.
+
+    Reinforcement Learning: Training agents to make sequential decisions by receiving feedback from their environment.
+
+    Knowledge Representation and Reasoning: Representing information in a structured manner and using logical rules for problem-solving and decision-making.
+
+    Expert Systems: Building computer programs that emulate human expertise in a specific domain to provide intelligent recommendations or solutions.
+
+    Robotics: Combining AI with robotics to develop intelligent machines capable of perceiving, interacting, and manipulating the physical world.
+
+    Genetic Algorithms: Applying evolutionary principles to solve complex problems by iteratively generating and refining solutions.
+
+    Fuzzy Logic: Handling uncertainty and imprecise information by using degrees of truth rather than strict binary values. 
